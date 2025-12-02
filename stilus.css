@@ -1,0 +1,109 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: auto;
+    color: #456280;
+    background-image: url(kepek/v3.jpg);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* nav */
+ul {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    overflow: hidden;
+}
+li {
+    float: left;
+} 
+li a {
+    padding: 15px 40px;
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    color: #456280;
+    font-weight: bold;
+}
+
+/* tablazat + kep */
+aside img {
+    margin: 10px;
+    height: 200px;
+    border: 5px solid #506a85;
+}
+table, td, th {
+    padding: 5px;
+    border: 2px solid #506a85;
+    border-collapse: collapse;
+}
+table {
+    width: 80%;
+    text-align: center;
+}
+th {
+    padding: 10px;
+    background-color: #506a85;
+    color: #f3efe9;
+}
+tr:nth-child(odd){
+    background-color: #f3efe9;
+    color: #456280;
+}
+tr:nth-child(even){
+    background-color: #cfc6b5;
+}
+
+/* vaz elemek */
+main {
+    margin: auto;
+    width: 80%;
+    max-width: 1000px;
+    background-color: #cfc6b5;
+    border: 2px solid #506a85;
+    display: grid;
+    grid-template-columns: 2fr 5fr;
+    grid-template-areas:"he he"
+                        "na na"
+                        "as ar"
+                        "fo fo";
+}
+header {
+    grid-area: he;
+    height: 30px;
+    background-color: #506a85;
+}
+nav {
+    grid-area: na;
+}
+article {
+    grid-area: ar;
+    margin: 20px;
+    text-align: center;
+}
+aside {
+    grid-area: as;
+    display: grid;
+    padding: 20px;
+    grid-template-columns: 2fr 2fr;
+}
+footer {
+    grid-area: fo;
+    margin-bottom: 20px;
+    text-align: center;
+    background-color: #506a85;
+    color: #cfc6b5;
+}
+
+/* reszponzivitas */
+@media screen and (max-width:700px) {
+    main {
+        grid-template-columns: 1fr;
+        grid-template-areas: "he"
+                             "na"
+                             "ar"
+                             "as"
+                             "fo";
+    }
+}
